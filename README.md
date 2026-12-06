@@ -8,10 +8,17 @@ Homebrew tap for [macXenos](https://github.com/bourbonicfisky/macXenos), a nativ
 brew install --cask tokyob0t/macxenos/macxenos
 ```
 
+Homebrew treats casks from third-party taps as untrusted by default. If it asks, trust the tap first:
+
+```sh
+brew trust tokyob0t/macxenos
+```
+
 Or tap first, then install:
 
 ```sh
 brew tap tokyob0t/macxenos
+brew trust tokyob0t/macxenos
 brew install --cask macxenos
 ```
 
